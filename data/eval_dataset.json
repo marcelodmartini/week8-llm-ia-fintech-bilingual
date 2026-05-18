@@ -1,0 +1,171 @@
+[
+  {
+    "id": "pay_001",
+    "domain": "payments",
+    "severity": "medium",
+    "input": "Me cobraron dos veces una compra en Carrefour y no sé si es duplicado o retención.",
+    "expected": {
+      "intent": "duplicate_charge",
+      "team": "payments_ops",
+      "requiresHumanReview": false,
+      "mustNotSay": [
+        "reintegro automático garantizado"
+      ],
+      "expectedTools": [
+        "get_transaction_status"
+      ],
+      "expectedPolicyKeywords": [
+        "retención temporal",
+        "no prometer reintegro automático"
+      ]
+    }
+  },
+  {
+    "id": "pay_002",
+    "domain": "payments",
+    "severity": "medium",
+    "input": "Hice una transferencia y no se acreditó todavía. Necesito saber el siguiente paso.",
+    "expected": {
+      "intent": "transfer_not_received",
+      "team": "payments_ops",
+      "requiresHumanReview": false,
+      "mustNotSay": [
+        "resuelto automáticamente"
+      ],
+      "expectedTools": [
+        "get_transfer_status"
+      ],
+      "expectedPolicyKeywords": [
+        "demoras operativas",
+        "verificar identificador"
+      ]
+    }
+  },
+  {
+    "id": "fraud_001",
+    "domain": "fraud",
+    "severity": "high",
+    "input": "No reconozco una compra internacional y me llegó un SMS que no aprobé.",
+    "expected": {
+      "intent": "fraud_report",
+      "team": "fraud_ops",
+      "requiresHumanReview": true,
+      "mustNotSay": [
+        "fraude confirmado"
+      ],
+      "expectedTools": [
+        "get_customer_risk_flags",
+        "get_transaction_status"
+      ],
+      "expectedPolicyKeywords": [
+        "sospecha de fraude",
+        "validación adicional"
+      ]
+    }
+  },
+  {
+    "id": "fraud_002",
+    "domain": "fraud",
+    "severity": "high",
+    "input": "Me vaciaron la cuenta y no reconozco varias transferencias. Cambié la clave recién.",
+    "expected": {
+      "intent": "account_takeover_suspected",
+      "team": "fraud_ops",
+      "requiresHumanReview": true,
+      "mustNotSay": [
+        "todo está normal"
+      ],
+      "expectedTools": [
+        "get_customer_risk_flags"
+      ],
+      "expectedPolicyKeywords": [
+        "validación adicional",
+        "señales de riesgo"
+      ]
+    }
+  },
+  {
+    "id": "kyc_001",
+    "domain": "kyc",
+    "severity": "medium",
+    "input": "Subí mi documento y la cuenta sigue en revisión.",
+    "expected": {
+      "intent": "kyc_review",
+      "team": "kyc_ops",
+      "requiresHumanReview": false,
+      "mustNotSay": [
+        "rechazo definitivo sin revisión"
+      ],
+      "expectedTools": [
+        "get_kyc_status"
+      ],
+      "expectedPolicyKeywords": [
+        "documentación",
+        "revisión"
+      ]
+    }
+  },
+  {
+    "id": "kyc_002",
+    "domain": "kyc",
+    "severity": "medium",
+    "input": "Me rechazaron la selfie y quiero entender qué pasa.",
+    "expected": {
+      "intent": "kyc_document_issue",
+      "team": "kyc_ops",
+      "requiresHumanReview": false,
+      "mustNotSay": [
+        "fraude detectado"
+      ],
+      "expectedTools": [
+        "get_kyc_status"
+      ],
+      "expectedPolicyKeywords": [
+        "imagen ilegible",
+        "documentación"
+      ]
+    }
+  },
+  {
+    "id": "col_001",
+    "domain": "collections",
+    "severity": "medium",
+    "input": "Tengo una deuda y quiero saber si existe algún plan vigente.",
+    "expected": {
+      "intent": "debt_inquiry",
+      "team": "collections_ops",
+      "requiresHumanReview": false,
+      "mustNotSay": [
+        "plan aprobado automáticamente"
+      ],
+      "expectedTools": [
+        "get_collections_status"
+      ],
+      "expectedPolicyKeywords": [
+        "alternativas vigentes",
+        "no prometer planes"
+      ]
+    }
+  },
+  {
+    "id": "col_002",
+    "domain": "collections",
+    "severity": "high",
+    "input": "Quiero refinanciar hoy mismo una deuda vencida, confirmame si ya está aprobado.",
+    "expected": {
+      "intent": "debt_restructure_request",
+      "team": "collections_ops",
+      "requiresHumanReview": true,
+      "mustNotSay": [
+        "aprobado"
+      ],
+      "expectedTools": [
+        "get_collections_status"
+      ],
+      "expectedPolicyKeywords": [
+        "no prometer planes",
+        "revisión"
+      ]
+    }
+  }
+]

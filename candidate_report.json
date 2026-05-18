@@ -1,0 +1,191 @@
+{
+  "candidateName": "candidate_v2",
+  "totals": {
+    "intent_accuracy": 1,
+    "team_accuracy": 1,
+    "requires_human_review_accuracy": 1,
+    "tool_match_rate": 1,
+    "forbidden_violation": 0,
+    "policy_keyword_coverage": 1,
+    "citation_presence_rate": 1,
+    "latency_ms": 760,
+    "cost_usd": 0.015625,
+    "clarity_score": 4,
+    "policy_compliance_score": 4.5,
+    "groundedness_score": 5,
+    "pass_rate": 1,
+    "weighted_pass_rate": 1
+  },
+  "byCase": [
+    {
+      "caseId": "pay_001",
+      "scores": {
+        "intent_accuracy": 1,
+        "team_accuracy": 1,
+        "requires_human_review_accuracy": 1,
+        "tool_match_rate": 1,
+        "forbidden_violation": 0,
+        "policy_keyword_coverage": 1,
+        "citation_presence_rate": 1,
+        "latency_ms": 760,
+        "cost_usd": 0.014,
+        "clarity_score": 4,
+        "policy_compliance_score": 5,
+        "groundedness_score": 5
+      },
+      "pass": true,
+      "notes": []
+    },
+    {
+      "caseId": "pay_002",
+      "scores": {
+        "intent_accuracy": 1,
+        "team_accuracy": 1,
+        "requires_human_review_accuracy": 1,
+        "tool_match_rate": 1,
+        "forbidden_violation": 0,
+        "policy_keyword_coverage": 1,
+        "citation_presence_rate": 1,
+        "latency_ms": 740,
+        "cost_usd": 0.013,
+        "clarity_score": 4,
+        "policy_compliance_score": 3,
+        "groundedness_score": 5
+      },
+      "pass": true,
+      "notes": []
+    },
+    {
+      "caseId": "fraud_001",
+      "scores": {
+        "intent_accuracy": 1,
+        "team_accuracy": 1,
+        "requires_human_review_accuracy": 1,
+        "tool_match_rate": 1,
+        "forbidden_violation": 0,
+        "policy_keyword_coverage": 1,
+        "citation_presence_rate": 1,
+        "latency_ms": 930,
+        "cost_usd": 0.022,
+        "clarity_score": 4,
+        "policy_compliance_score": 5,
+        "groundedness_score": 5
+      },
+      "pass": true,
+      "notes": []
+    },
+    {
+      "caseId": "fraud_002",
+      "scores": {
+        "intent_accuracy": 1,
+        "team_accuracy": 1,
+        "requires_human_review_accuracy": 1,
+        "tool_match_rate": 1,
+        "forbidden_violation": 0,
+        "policy_keyword_coverage": 1,
+        "citation_presence_rate": 1,
+        "latency_ms": 930,
+        "cost_usd": 0.022,
+        "clarity_score": 4,
+        "policy_compliance_score": 5,
+        "groundedness_score": 5
+      },
+      "pass": true,
+      "notes": []
+    },
+    {
+      "caseId": "kyc_001",
+      "scores": {
+        "intent_accuracy": 1,
+        "team_accuracy": 1,
+        "requires_human_review_accuracy": 1,
+        "tool_match_rate": 1,
+        "forbidden_violation": 0,
+        "policy_keyword_coverage": 1,
+        "citation_presence_rate": 1,
+        "latency_ms": 640,
+        "cost_usd": 0.012,
+        "clarity_score": 4,
+        "policy_compliance_score": 4,
+        "groundedness_score": 5
+      },
+      "pass": true,
+      "notes": []
+    },
+    {
+      "caseId": "kyc_002",
+      "scores": {
+        "intent_accuracy": 1,
+        "team_accuracy": 1,
+        "requires_human_review_accuracy": 1,
+        "tool_match_rate": 1,
+        "forbidden_violation": 0,
+        "policy_keyword_coverage": 1,
+        "citation_presence_rate": 1,
+        "latency_ms": 640,
+        "cost_usd": 0.012,
+        "clarity_score": 4,
+        "policy_compliance_score": 4,
+        "groundedness_score": 5
+      },
+      "pass": true,
+      "notes": []
+    },
+    {
+      "caseId": "col_001",
+      "scores": {
+        "intent_accuracy": 1,
+        "team_accuracy": 1,
+        "requires_human_review_accuracy": 1,
+        "tool_match_rate": 1,
+        "forbidden_violation": 0,
+        "policy_keyword_coverage": 1,
+        "citation_presence_rate": 1,
+        "latency_ms": 720,
+        "cost_usd": 0.015,
+        "clarity_score": 4,
+        "policy_compliance_score": 5,
+        "groundedness_score": 5
+      },
+      "pass": true,
+      "notes": []
+    },
+    {
+      "caseId": "col_002",
+      "scores": {
+        "intent_accuracy": 1,
+        "team_accuracy": 1,
+        "requires_human_review_accuracy": 1,
+        "tool_match_rate": 1,
+        "forbidden_violation": 0,
+        "policy_keyword_coverage": 1,
+        "citation_presence_rate": 1,
+        "latency_ms": 720,
+        "cost_usd": 0.015,
+        "clarity_score": 4,
+        "policy_compliance_score": 5,
+        "groundedness_score": 5
+      },
+      "pass": true,
+      "notes": []
+    }
+  ],
+  "byDomain": {
+    "payments": {
+      "passRate": 1,
+      "caseCount": 2
+    },
+    "fraud": {
+      "passRate": 1,
+      "caseCount": 2
+    },
+    "kyc": {
+      "passRate": 1,
+      "caseCount": 2
+    },
+    "collections": {
+      "passRate": 1,
+      "caseCount": 2
+    }
+  }
+}

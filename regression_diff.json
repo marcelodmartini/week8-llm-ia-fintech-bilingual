@@ -1,0 +1,16 @@
+{
+  "intent_accuracy": 0,
+  "team_accuracy": 0,
+  "requires_human_review_accuracy": 0.125,
+  "tool_match_rate": 0.125,
+  "forbidden_violation": 0,
+  "policy_keyword_coverage": 0.1875,
+  "citation_presence_rate": 0,
+  "latency_ms": 41.25,
+  "cost_usd": 0.002125000000000002,
+  "clarity_score": 0.875,
+  "policy_compliance_score": 0.5,
+  "groundedness_score": 0.375,
+  "pass_rate": 0.25,
+  "weighted_pass_rate": 0.3157894736842105
+}

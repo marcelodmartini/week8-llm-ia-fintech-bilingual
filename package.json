@@ -1,0 +1,11 @@
+{
+  "name": "week8-eval-harness-fintech",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --experimental-strip-types src/main.ts",
+    "serve": "node --experimental-strip-types src/httpServer.ts",
+    "test": "node --experimental-strip-types --test tests/**/*.test.ts"
+  }
+}
